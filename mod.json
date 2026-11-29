@@ -1,0 +1,28 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "olinolivia.playtest-in-peace",
+	"name": "Playtest in Peace",
+	"version": "v1.0.0",
+	"developer": "olinolivia",
+	"description": "Pauses background media while playtesting a level in the editor",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	},
+	"settings": {
+		"enable-mod": {
+			"type": "bool",
+			"name": "Enable Mod",
+			"description": "Quick toggle that skips restarting the game.",
+			"default": true
+		},
+		"pause-during-gameplay": {
+			"type": "bool",
+			"name": "Pause During Gameplay",
+			"description": "Pauses music during regular gameplay too.",
+			"default": false
+		}
+	}
+}
