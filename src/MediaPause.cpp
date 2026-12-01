@@ -21,7 +21,11 @@ Foundation::IAsyncOperation<GlobalSystemMediaTransportControlsSession> MediaPaus
 
 winrt::fire_and_forget MediaPause::pause() {
     const auto session = co_await getSession();
-    current = new MediaPause(session.GetPlaybackInfo().PlaybackStatus() == GlobalSystemMediaTransportControlsSessionPlaybackStatus::Playing);
+    if (!session) co_return;
+    const auto playbackInfo = session.GetPlaybackInfo();
+    if (!playbackInfo) co_return;
+    const auto playbackStatus = playbackInfo.PlaybackStatus();
+    current = new MediaPause(playbackStatus == GlobalSystemMediaTransportControlsSessionPlaybackStatus::Playing);
     // ReSharper disable once CppExpressionWithoutSideEffects
     session.TryPauseAsync();
 }
