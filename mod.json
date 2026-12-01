@@ -5,7 +5,7 @@
 	},
 	"id": "olinolivia.playtest-in-peace",
 	"name": "Playtest in Peace",
-	"version": "v1.0.0",
+	"version": "v1.0.1",
 	"developer": "olinolivia",
 	"description": "Pauses background media while playtesting a level in the editor",
 	"dependencies": {
@@ -24,5 +24,13 @@
 			"description": "Pauses music during regular gameplay too.",
 			"default": false
 		}
+	},
+	"tags": [
+		"offline",
+		"editor",
+		"enhancement"
+	],
+	"links": {
+		"source": "https://github.com/olinolivia/Playtest-In-Peace"
 	}
 }
