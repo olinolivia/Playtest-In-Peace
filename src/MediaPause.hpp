@@ -6,8 +6,8 @@
 #define PLAYTEST_MEDIA_PAUSE_MEDIACONTROLS_HPP
 
 #pragma comment(lib, "windowsapp.lib")
-#include <winrt/windows.media.control.h>
-#include <winrt/windows.foundation.h>
+#include <winrt/Windows.Media.Control.h>
+#include <winrt/Windows.Foundation.h>
 
 using namespace winrt::Windows;
 using namespace Media::Control;
