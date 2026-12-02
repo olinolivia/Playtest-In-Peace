@@ -5,7 +5,7 @@
 	},
 	"id": "olinolivia.playtest-in-peace",
 	"name": "Playtest in Peace",
-	"version": "v1.0.1",
+	"version": "v1.0.2",
 	"developer": "olinolivia",
 	"description": "Pauses background media while playtesting a level in the editor",
 	"dependencies": {
