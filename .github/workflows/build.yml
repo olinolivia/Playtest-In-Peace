@@ -23,10 +23,9 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: geode-sdk/build-geode-mod-docker@v1
+      - uses: geode-sdk/build-geode-mod@main
         with:
           target: ${{ matrix.config.target }}
-          upload: true
 
   merge:
     name: Merge
